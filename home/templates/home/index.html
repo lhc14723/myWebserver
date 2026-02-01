@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+    <style>
+        body { 
+            font-family: "Microsoft YaHei", Arial, sans-serif; 
+            margin: 40px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container { 
+            background: white; 
+            padding: 40px; 
+            border-radius: 10px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 { color: #333; border-bottom: 3px solid #667eea; padding-bottom: 10px; }
+        .time { 
+            color: #e74c3c; 
+            font-size: 1.3em; 
+            font-weight: bold;
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .info { color: #666; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ heading }}</h1>
+        <p>{{ description }}</p>
+        <p class="time">⏰ 当前时间：{{ current_time }}</p>
+        <p class="info">刷新页面查看更新 | 用户：{{ user|default:"访客" }}</p>
+    </div>
+</body>
+</html>
